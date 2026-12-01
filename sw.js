@@ -1,8 +1,8 @@
 /* TecGo · ENERGÉTICOS — cache aislada por aplicación y versión
    Solo almacena recursos del alcance de TecGo, sin datos ni otros repositorios. */
 const PREFIX = 'tecgo-energeticos-v';
-const CACHE = PREFIX + '4';
-const FILES = ['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./assets/logo.png','./assets/ingeniero.jpg'];
+const CACHE = PREFIX + '5';
+const FILES = ['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./assets/logo.png','./assets/ingeniero.jpg','./comercial/red-comercial.js'];
 const SCOPE = new URL(self.registration.scope);
 function ownRequest(req) {
  const u = new URL(req.url);
